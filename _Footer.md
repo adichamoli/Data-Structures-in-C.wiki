@@ -1,0 +1,1 @@
+This project was created as a reference for myself, as I learned about these data structures and algorithms Or any other person who wants to learn Data structures.
